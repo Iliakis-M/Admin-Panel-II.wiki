@@ -1,6 +1,6 @@
   
 **This module depends on**:  
-* [vale-server-ii](https://github.com/Valen-H/Server-II)  
+* [vale-server-ii](https://github.com/Iliakis-M/Server-II)  
 * chalk (optional)  
 * fs-extra  
 * socket.io  
