@@ -1,7 +1,8 @@
-
-## Dependencies
-
-* chalk (optional)
-* fs-extra
-* socket.io
-* _client-side_: Plotly.js
+  
+**This module depends on**:  
+* [vale-server-ii](https://github.com/Valen-H/Server-II)  
+* chalk (optional)  
+* fs-extra  
+* socket.io  
+* *client-side*: Plotly.js  
+  
